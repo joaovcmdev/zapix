@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de QR Code PIX</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de QR Code para PIX</h1>
+        <form id="pixForm">
+            <label for="pixKey">Chave PIX:</label>
+            <input type="text" id="pixKey" required placeholder="Digite sua chave PIX">
+
+            <label for="merchantName">Nome do Recebedor:</label>
+            <input type="text" id="merchantName" required placeholder="Nome do recebedor">
+
+            <label for="merchantCity">Cidade do Recebedor:</label>
+            <input type="text" id="merchantCity" required placeholder="Cidade do recebedor">
+
+            <label for="amount">Valor (opcional):</label>
+            <input type="number" id="amount" step="0.01" placeholder="0.00">
+
+            <label for="description">Descrição (opcional):</label>
+            <input type="text" id="description" placeholder="Descrição do pagamento">
+
+            <button type="submit">Gerar QR Code</button>
+        </form>
+        <div id="qrCodeContainer" style="display: none;">
+            <h2>QR Code Gerado:</h2>
+            <div id="qrCode"></div>
+            <button id="downloadBtn">Baixar QR Code</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

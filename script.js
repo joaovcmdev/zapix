@@ -1,4 +1,4 @@
-// Função para calcular CRC16-CCITT
+// Função para calcular CRC16-CCITT ll
 function crc16ccitt(data) {
     const polynomial = 0x1021;
     let crc = 0xFFFF;
